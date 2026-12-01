@@ -1,5 +1,5 @@
 [versions]
-agp = "9.5.1"
+agp = "9.5.3"
 appcompat = "1.8.0"
 coreKtx = "1.19.1"
 junit = "4.13.2"
@@ -8,9 +8,9 @@ espressoCore = "3.7.0"
 lifecycleRuntimeKtx = "2.10.0"
 activityCompose = "1.13.0"
 kotlin = "2.4.21"
-composeBom = "2026.09.00"
+composeBom = "2026.11.01"
 media3 = "1.11.1"
-navigation = "2.8.8"
+navigation = "2.10.2"
 room = "2.8.5"
 coil = "2.7.0"
 ksp = "2.3.14"
@@ -25,7 +25,7 @@ hiltNavigation = "1.4.0"
 baselineProfile = "1.5.0"
 benchmarkMacro = "1.5.0"
 uiautomator = "2.4.1"
-wire = "7.2.1"
+wire = "7.2.2"
 
 [libraries]
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
